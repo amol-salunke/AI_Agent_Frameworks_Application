@@ -1,0 +1,20 @@
+# ===============================
+# UI Framework
+# ===============================
+gradio==5.33.1
+
+# ===============================
+# Environment Variables
+# ===============================
+python-dotenv==1.1.0
+
+openai==1.109.1     # Required so CrewAI can call OpenAI models
+
+# ===============================
+# AI Agent Frameworks
+# ===============================
+
+# CrewAI
+crewai==0.36.1
+
+

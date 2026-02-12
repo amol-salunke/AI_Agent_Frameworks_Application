@@ -1,0 +1,27 @@
+# ===============================
+# UI Framework
+# ===============================
+gradio==5.33.1
+
+# ===============================
+# Environment Variables
+# ===============================
+python-dotenv==1.0.1
+
+# ===============================
+# AI Agent Frameworks
+# ===============================
+
+# LangGraph
+langgraph==0.2.16
+langchain==0.2.14
+langchain-core==0.2.32
+langchain-openai==0.1.17
+openai==1.35.14
+httpx==0.27.0
+
+
+
+
+
+

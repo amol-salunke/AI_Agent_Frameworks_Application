@@ -1,0 +1,21 @@
+# ===============================
+# UI Framework
+# ===============================
+gradio==5.33.1
+
+# ===============================
+# Environment Variables
+# ===============================
+python-dotenv==1.0.1
+
+# ===============================
+# LlamaIndex Frameworks
+# ===============================
+llama-index==0.10.55
+llama-index-llms-ollama==0.1.4
+llama-index-embeddings-huggingface==0.1.4
+sentence-transformers==2.7.0
+torch==2.1.2
+transformers==4.37.0
+ollama==0.6.1
+pypdf==4.2.0
